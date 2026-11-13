@@ -516,3 +516,44 @@ A broad shallow depression may be a tar kiln, a borrow pit, a collapsed cellar, 
 **Response format:** Binary. Return `true` if the trait is present, `false` if absent.
 
 
+## Grave
+
+**Data type:** binary
+
+**Short Description:** An isolated example of a single grave marker not part of a broader graveyard
+
+**Definition:** Marked or unmarked graves that are isolated, and not identified as part of a broader family, or community graveyard. 
+
+**Inclusion criteria:** Described in text OR indicated in structured fields. Code present when the form describes an isolated grave, marked with or without a headstone. 
+
+**Exclusion criteria:** Not described in text AND not indicated in structured fields. If the form only discusses the presence of graves in the context of a graveyard with at least two graves, mark as absent, or if there is no discussion of graves or grave markers at all, count as absent. 
+
+**Typical exemplars:** "The homestead has evidence for a single marked grave with a decayed headstone", "The isolated grave marked does not appear associated with a larger cemetery".
+
+**Atypical exemplars:** "We identified a depression and potential grave marker without writings that could represent an isolated grave".
+
+**Close but no:** "Both graves are located 20m away from the likely homestead foundation". 
+
+**Response format:** Binary. Return `true` if the trait is present, `false` if absent.
+
+
+## Graveyard
+
+**Data type:** binary
+
+**Short Description:** Two or more graves identified in a broader graveyard
+
+**Definition:** Graveyard containing two or more graves. 
+
+**Inclusion criteria:** Described in text OR indicated in structured fields. Code present when the form describes a graveyard or set of two or more marked or unmarked graves. 
+
+**Exclusion criteria:** Not described in text AND not indicated in structured fields. If the form only discusses an isolated grave as being present, or if there is no description of graves marked or unmarked at all, call absent. 
+
+**Typical exemplars:** "The site consists of a graveyard dating to the early 20th century"
+
+**Atypical exemplars:** "The homestead has a potential small family burial plot with unmarked graves"
+
+**Close but no:** "The grave is located 20m away from the likely homestead foundation". 
+
+**Response format:** Binary. Return `true` if the trait is present, `false` if absent.
+
